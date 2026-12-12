@@ -598,3 +598,8 @@
 - word: "Fiszka"
   translation: "картка"
   false_translation: "фішка"
+
+- word: "Zatrudnienie"
+  translation: "працевлаштування"
+  another_translation: "зайнятість"
+  false_translation: "ускладнення"
